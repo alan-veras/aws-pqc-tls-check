@@ -75,3 +75,7 @@ For what AWS officially claims, see its [Post-Quantum Confidentiality Readiness]
 ## Contributing
 
 If you run it from another country, network or OpenSSL version, opening an issue with your result is very welcome.
+
+## Related
+
+[pqc-brasil](https://github.com/alan-veras/pqc-brasil): a weekly dashboard of post-quantum TLS on Brazilian sites ([live page](https://alan-veras.github.io/pqc-brasil/)).
