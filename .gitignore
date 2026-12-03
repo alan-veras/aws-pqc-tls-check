@@ -1,0 +1,8 @@
+# Your own runs stay local; only the sample result is versioned.
+results/*
+!results/pqc-20261203T140158Z.md
+
+# Editor and OS files
+*.swp
+*~
+.DS_Store
